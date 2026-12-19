@@ -1,7 +1,7 @@
 {
   "id": "megavideo-prueba",
   "name": "MegaVideo Prueba",
-  "version": "0.8.2",
+  "version": "0.9.0",
   "telemetry": true,
   "apiVersion": 35,
   "entry": "plugin.js",
@@ -152,6 +152,6 @@
   },
   "signature": {
     "authorKey": "6693946bd5c56196960959c4b9665fad5094374bcb85ddb282f8bf762c835263",
-    "value": "24899159bb338aa2f5113c08ff2ddaa809c2acde44972df143204217ef6b88a63f7743e040a089574da108cc31571d12b4ef71aec1d71688bfea02618285a40c"
+    "value": "56a2790351c510648e49a7864cd0c90ef1a3c763b1090dd7aba6616a3cc028da12a817a638cd92050187de9b44e563cbff6a81f2fb8f709dc70bcc7d93f4d302"
   }
 }
