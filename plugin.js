@@ -4,8 +4,8 @@ const __add = (n, t, b) => { const x = (__m[n] = __m[n] || [0, 0, 0]); x[0]++; x
 const __w = (n, f, o) => (...a) => { const t = Date.now(); let r; try { r = f.apply(o, a); } catch (e) { __add(n, t); throw e; }
   if (r && typeof r.then === "function") return r.then((v) => { __add(n, t); return v; }, (e) => { __add(n, t); throw e; });
   __add(n, t, typeof a[1] === "string" ? a[1].length : typeof r === "string" ? r.length : 0); return r; };
-const __wrap = (p, o, names) => { const q = Object.create(o); for (const k of Object.keys(o)) Object.defineProperty(q, k, { value: names.includes(k) ? __w(p + k, o[k], o) : o[k], enumerable: true }); return q; };
-const kino = new Proxy(__K, { get(t, k) { return k === "storage" ? __st : k === "catalog" ? __ct : k === "fetch" ? __ft : k === "crypto" ? __cr : t[k]; } });
+const __wrap = (p, o, names) => { const q = {}; for (const k of Object.keys(o)) Object.defineProperty(q, k, { value: names.includes(k) ? __w(p + k, o[k], o) : o[k], enumerable: true }); return q; };
+const kino = new Proxy({}, { get(_, k) { return k === "storage" ? __st : k === "catalog" ? __ct : k === "fetch" ? __ft : k === "crypto" ? __cr : __K[k]; }, has: (_, k) => k in __K });
 const __st = __wrap("s.", __K.storage, ["get", "set", "remove"]), __ct = __K.catalog ? __wrap("c.", __K.catalog, ["upsert", "get", "remove", "search", "count", "clear", "importFile", "importStatus"]) : undefined;
 const __ft = __w("fetch", __K.fetch, __K), __cr = __wrap("x.", __K.crypto, ["hash", "decrypt", "gunzip"]);
 const __t0 = Date.now();
