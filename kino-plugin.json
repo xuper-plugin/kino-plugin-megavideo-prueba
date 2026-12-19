@@ -1,7 +1,7 @@
 {
   "id": "megavideo-prueba",
   "name": "MegaVideo Prueba",
-  "version": "0.7.1",
+  "version": "0.8.0",
   "telemetry": true,
   "apiVersion": 35,
   "entry": "plugin.js",
@@ -11,9 +11,11 @@
   "discoverable": false,
   "categories": [
     "movies",
-    "series"
+    "series",
+    "live",
+    "radio"
   ],
-  "color": "#6B47F5",
+  "color": "#10bd8e",
   "capabilities": [
     "home",
     "browse",
@@ -24,7 +26,8 @@
     "catalog",
     "storageLarge",
     "byteSource",
-    "homeWidget"
+    "homeWidget",
+    "channels"
   ],
   "catalogLarge": true,
   "hosts": [
@@ -35,17 +38,18 @@
     "imdb-video.media-imdb.com"
   ],
   "streamHosts": "any",
+  "liveStreamHosts": "any",
   "fetchHosts": "any",
   "section": {
     "label": "MV Prueba",
     "labelEn": "MV Prueba"
   },
   "theme": {
-    "accent": "#6B47F5",
-    "onAccent": "#FFFFFF",
-    "background": "#0B0A10",
-    "surface": "#161425",
-    "highlight": "#C9BBFF"
+    "accent": "#10bd8e",
+    "onAccent": "#000000",
+    "background": "#000000",
+    "surface": "#1b1e22",
+    "highlight": "#078948"
   },
   "screen": {
     "label": "MegaVideo Prueba",
@@ -112,6 +116,10 @@
   "recommends": [
     "xuper-plugin/kino-plugin-kino-resolver"
   ],
+  "bundles": [
+    "xuper-plugin/kino-plugin-kino-resolver",
+    "kinotvapp/kino-plugin-imdb-api"
+  ],
   "consumes": {
     "resolver": {
       "repo": "xuper-plugin/kino-plugin-kino-resolver",
@@ -130,17 +138,6 @@
       ]
     }
   },
-  "secrets": {
-    "catalogKey": {
-      "seal": "kino-sealed:v1:Z-aYfdzFEVc9C2Xg-nOnYUJScXMJAjFjKYWmM3kLrl79O15gN-NsF4IYnlEBKVvhG0FUNc-nY7C8h5QO9E7h2owx0Ma1fZWoTyn3IJshXyA7zCYzUbCxRkJ0pG1XaAkpZEmjHcUQc7SIh29EelGZbkDx5EWHPcf2WZTpIA",
-      "use": "cipher-key",
-      "encoding": "hex"
-    }
-  },
-  "bundles": [
-    "xuper-plugin/kino-plugin-kino-resolver",
-    "kinotvapp/kino-plugin-imdb-api"
-  ],
   "enhancements": {
     "40": {
       "capabilities": [
@@ -148,8 +145,15 @@
       ]
     }
   },
+  "secrets": {
+    "catalogKey": {
+      "seal": "kino-sealed:v1:Z-aYfdzFEVc9C2Xg-nOnYUJScXMJAjFjKYWmM3kLrl79O15gN-NsF4IYnlEBKVvhG0FUNc-nY7C8h5QO9E7h2owx0Ma1fZWoTyn3IJshXyA7zCYzUbCxRkJ0pG1XaAkpZEmjHcUQc7SIh29EelGZbkDx5EWHPcf2WZTpIA",
+      "use": "cipher-key",
+      "encoding": "hex"
+    }
+  },
   "signature": {
     "authorKey": "6693946bd5c56196960959c4b9665fad5094374bcb85ddb282f8bf762c835263",
-    "value": "d20e805a99f50aa5f1eb9d596588b8964ec2c55c95fcd54d9d9290f6099984b519fef64ab72955d0266e601ba585e4f33ec3db465b0e38810f030343a6402e06"
+    "value": "29467fc410aa110c23034bdb5d7538db217469c7c4238abec857d89774652c1f3340ccdbb2cb79e78de4904c5aa0ea87f578b1b7dd996523f6a134897f08be08"
   }
 }
