@@ -1,7 +1,7 @@
 {
   "id": "megavideo-prueba",
   "name": "MegaVideo Prueba",
-  "version": "0.8.1",
+  "version": "0.8.2",
   "telemetry": true,
   "apiVersion": 35,
   "entry": "plugin.js",
@@ -37,7 +37,6 @@
     "imdb-video.media-imdb.com"
   ],
   "streamHosts": "any",
-  "liveStreamHosts": "any",
   "fetchHosts": "any",
   "section": {
     "label": "MV Prueba",
@@ -153,6 +152,6 @@
   },
   "signature": {
     "authorKey": "6693946bd5c56196960959c4b9665fad5094374bcb85ddb282f8bf762c835263",
-    "value": "d07961ac357d97c2de6126cec53d239a95574a89b456f2d257bce4bee49b93f9f3234cfb006c4fd1a7bc3bed632e7ccddf4a2bb1828a9b32c9c2f6a80cb57009"
+    "value": "24899159bb338aa2f5113c08ff2ddaa809c2acde44972df143204217ef6b88a63f7743e040a089574da108cc31571d12b4ef71aec1d71688bfea02618285a40c"
   }
 }
