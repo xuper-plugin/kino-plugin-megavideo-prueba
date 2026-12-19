@@ -1,0 +1,155 @@
+{
+  "id": "megavideo-prueba",
+  "name": "MegaVideo Prueba",
+  "version": "0.6.0",
+  "telemetry": true,
+  "apiVersion": 35,
+  "entry": "plugin.js",
+  "icon": "icon.png",
+  "description": "Versión de prueba de MegaVideo. No es la versión para usar a diario.",
+  "author": "xuper-plugin",
+  "discoverable": false,
+  "categories": [
+    "movies",
+    "series"
+  ],
+  "color": "#6B47F5",
+  "capabilities": [
+    "home",
+    "browse",
+    "search",
+    "resolve",
+    "episodes",
+    "screen",
+    "catalog",
+    "storageLarge",
+    "byteSource",
+    "homeWidget"
+  ],
+  "catalogLarge": true,
+  "hosts": [
+    "github.com",
+    "release-assets.githubusercontent.com",
+    "objects.githubusercontent.com",
+    "image.tmdb.org",
+    "imdb-video.media-imdb.com"
+  ],
+  "streamHosts": "any",
+  "fetchHosts": "any",
+  "section": {
+    "label": "MV Prueba",
+    "labelEn": "MV Prueba"
+  },
+  "theme": {
+    "accent": "#6B47F5",
+    "onAccent": "#FFFFFF",
+    "background": "#0B0A10",
+    "surface": "#161425",
+    "highlight": "#C9BBFF"
+  },
+  "screen": {
+    "label": "MegaVideo Prueba",
+    "labelEn": "MegaVideo Prueba",
+    "icon": "movie",
+    "menuOpens": "screen",
+    "opensFrom": [
+      "menu",
+      "settings"
+    ],
+    "settingsButton": {
+      "label": "Abrir plugin",
+      "labelEn": "Open plugin"
+    },
+    "settingsIn": "both"
+  },
+  "setup": {
+    "route": "setup",
+    "inputs": {
+      "audio": {
+        "type": "select",
+        "options": [
+          "L",
+          "E",
+          "S"
+        ]
+      }
+    }
+  },
+  "settings": [
+    {
+      "key": "audio",
+      "type": "select",
+      "label": "Idioma preferido",
+      "labelEn": "Preferred language",
+      "default": "L",
+      "options": [
+        {
+          "value": "L",
+          "label": "Latino",
+          "labelEn": "Latin American Spanish"
+        },
+        {
+          "value": "E",
+          "label": "Castellano",
+          "labelEn": "Spanish (Spain)"
+        },
+        {
+          "value": "S",
+          "label": "Subtitulado",
+          "labelEn": "Subtitled"
+        }
+      ],
+      "hint": "Esa copia va primera; las demás quedan en el menú Servidor.",
+      "hintEn": "That copy plays first; the rest stay in the Server menu."
+    },
+    {
+      "key": "indexStatus",
+      "type": "status",
+      "label": "Índice",
+      "labelEn": "Index"
+    }
+  ],
+  "recommends": [
+    "xuper-plugin/kino-plugin-kino-resolver"
+  ],
+  "consumes": {
+    "resolver": {
+      "repo": "xuper-plugin/kino-plugin-kino-resolver",
+      "door": "resolver",
+      "calls": [
+        "resolve",
+        "rank"
+      ]
+    },
+    "imdb": {
+      "repo": "kinotvapp/kino-plugin-imdb-api",
+      "door": "imdb",
+      "calls": [
+        "fromTmdb",
+        "trailer"
+      ]
+    }
+  },
+  "secrets": {
+    "catalogKey": {
+      "seal": "kino-sealed:v1:Z-aYfdzFEVc9C2Xg-nOnYUJScXMJAjFjKYWmM3kLrl79O15gN-NsF4IYnlEBKVvhG0FUNc-nY7C8h5QO9E7h2owx0Ma1fZWoTyn3IJshXyA7zCYzUbCxRkJ0pG1XaAkpZEmjHcUQc7SIh29EelGZbkDx5EWHPcf2WZTpIA",
+      "use": "cipher-key",
+      "encoding": "hex"
+    }
+  },
+  "bundles": [
+    "xuper-plugin/kino-plugin-kino-resolver",
+    "kinotvapp/kino-plugin-imdb-api"
+  ],
+  "enhancements": {
+    "40": {
+      "capabilities": [
+        "trailer"
+      ]
+    }
+  },
+  "signature": {
+    "authorKey": "6693946bd5c56196960959c4b9665fad5094374bcb85ddb282f8bf762c835263",
+    "value": "6b1005353a0061811c4da19e4d193e2dda40b2c1949d32756d53058d3ba3a6e301055535b1e4fd7df5558d7734befba5bf230c10c5acfbdc5a8f126274f44807"
+  }
+}
