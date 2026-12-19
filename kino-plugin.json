@@ -1,7 +1,7 @@
 {
   "id": "megavideo-prueba",
   "name": "MegaVideo Prueba",
-  "version": "0.8.0",
+  "version": "0.8.1",
   "telemetry": true,
   "apiVersion": 35,
   "entry": "plugin.js",
@@ -26,8 +26,7 @@
     "catalog",
     "storageLarge",
     "byteSource",
-    "homeWidget",
-    "channels"
+    "homeWidget"
   ],
   "catalogLarge": true,
   "hosts": [
@@ -154,6 +153,6 @@
   },
   "signature": {
     "authorKey": "6693946bd5c56196960959c4b9665fad5094374bcb85ddb282f8bf762c835263",
-    "value": "29467fc410aa110c23034bdb5d7538db217469c7c4238abec857d89774652c1f3340ccdbb2cb79e78de4904c5aa0ea87f578b1b7dd996523f6a134897f08be08"
+    "value": "d07961ac357d97c2de6126cec53d239a95574a89b456f2d257bce4bee49b93f9f3234cfb006c4fd1a7bc3bed632e7ccddf4a2bb1828a9b32c9c2f6a80cb57009"
   }
 }
